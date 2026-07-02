@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Coding PRD"
+  short_description: "把原始需求整理成编码 Agent PRD"
+  default_prompt: "使用 $vibe-coding-prd 帮我写一个用来 vibe coding 的 PRD。"
